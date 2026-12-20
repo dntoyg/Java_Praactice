@@ -21,7 +21,6 @@ public class Main{
 
 
         member2.deactivateMembership();
-        member2.activateMembership();
         member3.deactivateMembership();
 
         member1.renewMembership(3);
@@ -34,13 +33,14 @@ public class Main{
         GymMember found = gym.searchMember(member1.getId());
         if(found != null){
             System.out.println("Member found:");
+
             System.out.print(found);
         }
         else{
             System.out.println("Member not found");
         }
 
-        System.out.println("\\n--- GYM STATISTICS ---");
+        System.out.println("\n--- GYM STATISTICS ---");
         System.out.println("Total member: " + gym.getMemberCount());
         System.out.println("Gym capacity: " + gym.getCapacity());
         System.out.println("Average age: " + gym.calculateAverageAge());
@@ -65,7 +65,7 @@ public class Main{
         boolean added=smallGym.addMember(new GymMember("Alikhan", 18));
         System.out.println("Second member added: "+ added);
 
-        System.out.print("\n--- EMPTY GYM TEST ---");
+        System.out.println("\n--- EMPTY GYM TEST ---");
         Gym emptyGym = new Gym(3);
         emptyGym.printAllMembers();
         System.out.println("Average age: " + emptyGym.calculateAverageAge());
